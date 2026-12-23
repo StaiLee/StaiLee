@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">StaiLee — Systems Architecture &amp; Capability Map</title>
+  <desc id="svgDesc">Four engineered pillars — AI Research &amp; Development, Red &amp; Blue Team Automation, Bespoke Tool Engineering and Full-AI Infrastructure — connected over a shared runtime bus into one integrated ecosystem. Engineered systems, not prompt wrappers.</desc>
+
+  <defs>
+    <linearGradient id="cardGradRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17121A"/>
+      <stop offset="100%" stop-color="#0B0C12"/>
+    </linearGradient>
+    <linearGradient id="cardGradGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101915"/>
+      <stop offset="100%" stop-color="#0B0C12"/>
+    </linearGradient>
+    <linearGradient id="foundationGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13151F"/>
+      <stop offset="100%" stop-color="#0B0C12"/>
+    </linearGradient>
+    <linearGradient id="dualStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF1F3D"/>
+      <stop offset="50%" stop-color="#B8375A"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="busDropGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF1F3D"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+    <radialGradient id="bgGlowRed" cx="22%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#FF1F3D" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowGreen" cx="80%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF1F3D" stop-opacity="0.65"/>
+      <stop offset="40%" stop-color="#FF1F3D" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FF1F3D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.6"/>
+      <stop offset="40%" stop-color="#22C55E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexPattern" width="72" height="83.14" patternUnits="userSpaceOnUse">
+      <path d="M24,0 L12,20.78 L-12,20.78 L-24,0 L-12,-20.78 L12,-20.78 Z M24,41.57 L12,62.35 L-12,62.35 L-24,41.57 L-12,20.78 L12,20.78 Z M24,83.14 L12,103.92 L-12,103.92 L-24,83.14 L-12,62.35 L12,62.35 Z M60,20.78 L48,41.57 L24,41.57 L12,20.78 L24,0 L48,0 Z M60,62.35 L48,83.14 L24,83.14 L12,62.35 L24,41.57 L48,41.57 Z" fill="none" stroke="#7E8AA0" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+
+    <path id="route1" d="M162 378 L162 402 L600 402 L600 434"/>
+    <path id="route2" d="M454 378 L454 402 L600 402 L600 434"/>
+    <path id="route4" d="M746 378 L746 402 L600 402 L600 434"/>
+    <path id="route3" d="M1038 378 L1038 402 L600 402 L600 434"/>
+    <path id="riserL" d="M308 400 L308 106"/>
+    <path id="riserR" d="M892 400 L892 106"/>
+
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', 'Courier New', monospace; }
+      .title { font-family: system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', sans-serif; font-size: 20px; font-weight: 700; fill: #F5F7FA; }
+      .sub { font-family: system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 400; fill: #C8CDD6; }
+      .tagRed { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 11.5px; letter-spacing: 0.6px; fill: #FF6B81; }
+      .tagGreen { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 11.5px; letter-spacing: 0.6px; fill: #4ADE80; }
+      .badgeRed { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 15px; font-weight: 700; fill: #FF6B81; }
+      .badgeGreen { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', 'Courier New', monospace; font-size: 15px; font-weight: 700; fill: #4ADE80; }
+      .legend { font-family: system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', sans-serif; font-size: 15px; fill: #D6DAE2; }
+    </style>
+  </defs>
+
+  <!-- Background : noir Vault, trame hexagonale et pluie Matrix statique très estompée -->
+  <rect width="1200" height="520" fill="#07070A"/>
+  <rect width="1200" height="520" fill="url(#hexPattern)"/>
+  <g class="mono" font-size="15" text-anchor="middle" fill="#22C55E" opacity="0.1">
+    <text x="14" y="24">オ</text><text x="14" y="46">0</text><text x="14" y="68">キ</text><text x="14" y="90">1</text><text x="14" y="112">ネ</text><text x="14" y="134">セ</text><text x="14" y="156">0</text><text x="14" y="178">カ</text><text x="14" y="200">1</text><text x="14" y="222">ウ</text><text x="14" y="244">エ</text><text x="14" y="266">0</text><text x="14" y="288">ソ</text><text x="14" y="310">タ</text><text x="14" y="332">1</text><text x="14" y="354">ハ</text><text x="14" y="376">0</text><text x="14" y="398">ク</text><text x="14" y="420">オ</text><text x="14" y="442">1</text><text x="14" y="464">キ</text><text x="14" y="486">エ</text>
+    <text x="307" y="18">1</text><text x="307" y="40">シ</text><text x="307" y="62">ネ</text><text x="307" y="84">0</text><text x="307" y="106">フ</text><text x="307" y="128">1</text><text x="307" y="150">オ</text><text x="307" y="172">セ</text><text x="307" y="194">カ</text><text x="307" y="216">0</text><text x="307" y="238">ウ</text><text x="307" y="260">1</text><text x="307" y="282">タ</text><text x="307" y="304">キ</text><text x="307" y="326">エ</text><text x="307" y="348">0</text><text x="307" y="370">ソ</text>
+    <text x="599" y="30">セ</text><text x="599" y="52">1</text><text x="599" y="74">カ</text><text x="599" y="96">オ</text><text x="599" y="118">0</text><text x="599" y="140">ネ</text><text x="599" y="162">1</text><text x="599" y="184">フ</text><text x="599" y="206">ウ</text><text x="599" y="228">0</text><text x="599" y="250">シ</text><text x="599" y="272">1</text><text x="599" y="294">キ</text><text x="599" y="316">タ</text><text x="599" y="338">0</text><text x="599" y="360">エ</text>
+    <text x="892" y="20">0</text><text x="892" y="42">ウ</text><text x="892" y="64">1</text><text x="892" y="86">ソ</text><text x="892" y="108">カ</text><text x="892" y="130">ネ</text><text x="892" y="152">0</text><text x="892" y="174">タ</text><text x="892" y="196">1</text><text x="892" y="218">オ</text><text x="892" y="240">シ</text><text x="892" y="262">0</text><text x="892" y="284">フ</text><text x="892" y="306">1</text><text x="892" y="328">セ</text><text x="892" y="350">エ</text><text x="892" y="372">キ</text>
+    <text x="1186" y="26">ネ</text><text x="1186" y="48">1</text><text x="1186" y="70">オ</text><text x="1186" y="92">カ</text><text x="1186" y="114">0</text><text x="1186" y="136">セ</text><text x="1186" y="158">ウ</text><text x="1186" y="180">1</text><text x="1186" y="202">フ</text><text x="1186" y="224">シ</text><text x="1186" y="246">0</text><text x="1186" y="268">タ</text><text x="1186" y="290">キ</text><text x="1186" y="312">1</text><text x="1186" y="334">ソ</text><text x="1186" y="356">エ</text><text x="1186" y="378">0</text><text x="1186" y="400">オ</text><text x="1186" y="422">カ</text><text x="1186" y="444">1</text><text x="1186" y="466">ネ</text><text x="1186" y="488">セ</text>
+  </g>
+  <g class="mono" font-size="15" text-anchor="middle" fill="#FF1F3D" opacity="0.09">
+    <text x="308" y="180">1</text><text x="308" y="202">ク</text><text x="308" y="224">0</text>
+    <text x="892" y="400">1</text><text x="892" y="422">ネ</text><text x="892" y="444">0</text>
+  </g>
+  <rect width="1200" height="520" fill="url(#bgGlowRed)"/>
+  <rect width="1200" height="520" fill="url(#bgGlowGreen)"/>
+
+  <!-- Bandeau supérieur -->
+  <rect x="30" y="21" width="9" height="9" fill="#FF1F3D" transform="rotate(45 34.5 25.5)"/>
+  <text x="49" y="30" class="mono" font-size="12.5" font-weight="700" letter-spacing="2" fill="#FF6B81">OFFENSIVE SECURITY × AI R&amp;D</text>
+  <text x="30" y="59" class="sans" font-size="21" font-weight="700" fill="#F5F7FA">Engineered systems, not prompt wrappers</text>
+
+  <rect x="948" y="17" width="222" height="28" rx="14" fill="#0D1016" stroke="#22C55E" stroke-opacity="0.38"/>
+  <circle cx="968" cy="31" r="4" fill="#22C55E"/>
+  <circle cx="968" cy="31" r="8" fill="url(#glowGreen)"/>
+  <text x="980" y="35" class="mono" font-size="11.5" letter-spacing="0.8" fill="#C8CDD6">HUMAN-VERIFIED BUILDS</text>
+  <text x="1170" y="59" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.2" fill="#8B92A2">4 PILLARS · ONE RUNTIME CORE</text>
+
+  <!-- Connecteurs fixes (uniquement dans les couloirs et sous les cartes) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M162 378 L162 402 M454 378 L454 402 M746 378 L746 402 M1038 378 L1038 402" stroke="#3B4154" stroke-width="2"/>
+    <path d="M162 402 L1038 402" stroke="#3B4154" stroke-width="2.4"/>
+    <path d="M162 402 L308 402 M454 402 L589 402 M611 402 L746 402 M892 402 L1038 402" stroke="#FF1F3D" stroke-opacity="0.32" stroke-width="1.4"/>
+    <path d="M600 402 L600 426" stroke="url(#busDropGrad)" stroke-width="2.6"/>
+    <path d="M308 400 L308 110 M892 400 L892 110" stroke="#22C55E" stroke-opacity="0.34" stroke-width="1.6" stroke-dasharray="4 5">
+      <animate attributeName="stroke-dashoffset" from="18" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g>
+    <circle cx="162" cy="402" r="3.5" fill="#FF1F3D"/>
+    <circle cx="454" cy="402" r="3.5" fill="#22C55E"/>
+    <circle cx="746" cy="402" r="3.5" fill="#22C55E"/>
+    <circle cx="1038" cy="402" r="3.5" fill="#FF1F3D"/>
+    <circle cx="308" cy="402" r="4" fill="#0B0C12" stroke="#4ADE80" stroke-width="1.6"/>
+    <circle cx="892" cy="402" r="4" fill="#0B0C12" stroke="#4ADE80" stroke-width="1.6"/>
+    <polygon points="303,114 313,114 308,106" fill="#4ADE80" fill-opacity="0.85"/>
+    <polygon points="887,114 897,114 892,106" fill="#4ADE80" fill-opacity="0.85"/>
+    <polygon points="595,420 605,420 600,427" fill="#4ADE80"/>
+    <polygon points="600,390 611,402 600,414 589,402" fill="#11131B" stroke="#F5F7FA" stroke-opacity="0.55" stroke-width="1.3"/>
+    <circle cx="600" cy="402" r="3" fill="#F5F7FA"/>
+  </g>
+
+  <!-- Paquets lumineux : convergents vers le bus puis socle, retours ascendants dans les couloirs -->
+  <g>
+    <g>
+      <circle r="13" fill="url(#glowRed)"/><circle r="4" fill="#FF1F3D"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.4s" begin="-0.4s" repeatCount="indefinite"/>
+      <animateMotion dur="5.4s" begin="-0.4s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowRed)"/><circle r="4" fill="#FF1F3D"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.4s" begin="-3.1s" repeatCount="indefinite"/>
+      <animateMotion dur="5.4s" begin="-3.1s" repeatCount="indefinite"><mpath href="#route1"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowGreen)"/><circle r="4" fill="#22C55E"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.85;1" dur="3.1s" begin="-0.8s" repeatCount="indefinite"/>
+      <animateMotion dur="3.1s" begin="-0.8s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowGreen)"/><circle r="4" fill="#22C55E"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.85;1" dur="3.1s" begin="-2.3s" repeatCount="indefinite"/>
+      <animateMotion dur="3.1s" begin="-2.3s" repeatCount="indefinite"><mpath href="#route2"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowGreen)"/><circle r="4" fill="#22C55E"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.85;1" dur="3.2s" begin="-0.3s" repeatCount="indefinite"/>
+      <animateMotion dur="3.2s" begin="-0.3s" repeatCount="indefinite"><mpath href="#route4"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowGreen)"/><circle r="4" fill="#22C55E"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.14;0.85;1" dur="3.2s" begin="-1.9s" repeatCount="indefinite"/>
+      <animateMotion dur="3.2s" begin="-1.9s" repeatCount="indefinite"><mpath href="#route4"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowRed)"/><circle r="4" fill="#FF1F3D"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.6s" begin="-1.6s" repeatCount="indefinite"/>
+      <animateMotion dur="5.6s" begin="-1.6s" repeatCount="indefinite"><mpath href="#route3"/></animateMotion>
+    </g>
+    <g>
+      <circle r="13" fill="url(#glowRed)"/><circle r="4" fill="#FF1F3D"/><circle r="1.7" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.6s" begin="-4.4s" repeatCount="indefinite"/>
+      <animateMotion dur="5.6s" begin="-4.4s" repeatCount="indefinite"><mpath href="#route3"/></animateMotion>
+    </g>
+    <g>
+      <circle r="12" fill="url(#glowGreen)"/><circle r="3.6" fill="#22C55E"/><circle r="1.5" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3.8s" begin="-0.6s" repeatCount="indefinite"/>
+      <animateMotion dur="3.8s" begin="-0.6s" repeatCount="indefinite"><mpath href="#riserL"/></animateMotion>
+    </g>
+    <g>
+      <circle r="12" fill="url(#glowGreen)"/><circle r="3.6" fill="#22C55E"/><circle r="1.5" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3.8s" begin="-2.5s" repeatCount="indefinite"/>
+      <animateMotion dur="3.8s" begin="-2.5s" repeatCount="indefinite"><mpath href="#riserL"/></animateMotion>
+    </g>
+    <g>
+      <circle r="12" fill="url(#glowGreen)"/><circle r="3.6" fill="#22C55E"/><circle r="1.5" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="4.1s" begin="-1.2s" repeatCount="indefinite"/>
+      <animateMotion dur="4.1s" begin="-1.2s" repeatCount="indefinite"><mpath href="#riserR"/></animateMotion>
+    </g>
+    <g>
+      <circle r="12" fill="url(#glowGreen)"/><circle r="3.6" fill="#22C55E"/><circle r="1.5" fill="#F5F7FA"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="4.1s" begin="-3.3s" repeatCount="indefinite"/>
+      <animateMotion dur="4.1s" begin="-3.3s" repeatCount="indefinite"><mpath href="#riserR"/></animateMotion>
+    </g>
+  </g>
+
+  <!-- Boîtes fixes et opaques -->
+  <!-- 01 · AI Research & Development (crimson) -->
+  <g id="pole-01">
+    <rect x="27" y="86" width="270" height="288" rx="14" fill="url(#cardGradRed)" stroke="#FF1F3D" stroke-opacity="0.36" stroke-width="1.4"/>
+    <rect x="27" y="86" width="270" height="288" rx="14" fill="none" stroke="#FF1F3D" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.1;0.62;0.1" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="28" y="102" width="3" height="256" rx="1.5" fill="#FF1F3D" fill-opacity="0.88"/>
+    <rect x="47" y="102" width="40" height="28" rx="7" fill="#FF1F3D" fill-opacity="0.12" stroke="#FF1F3D" stroke-opacity="0.55"/>
+    <text x="67" y="121.5" text-anchor="middle" class="badgeRed">01</text>
+    <g transform="translate(263 116)" fill="none" stroke="#FF6B81" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -8 L-9 6 M0 -8 L9 6 M-9 6 L9 6"/>
+      <circle cx="0" cy="-8" r="3.2" fill="#0B0C12"/>
+      <circle cx="-9" cy="6" r="3.2" fill="#0B0C12"/>
+      <circle cx="9" cy="6" r="3.2" fill="#0B0C12"/>
+    </g>
+    <text x="47" y="166" class="title"><tspan x="47" dy="0">AI Research &amp;</tspan><tspan x="47" dy="25">Development</tspan></text>
+    <line x1="47" y1="205" x2="277" y2="205" stroke="#FF1F3D" stroke-opacity="0.22"/>
+    <text x="47" y="226" class="tagRed">// AGENTIC R&amp;D SYSTEMS</text>
+    <g class="sub">
+      <rect x="48" y="253" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="60" y="258">Bespoke agent architectures</text>
+      <rect x="48" y="283" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="60" y="288">Eval loops &amp; guardrails</text>
+      <rect x="48" y="313" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="60" y="318">Routing &amp; fine-tuning audit</text>
+      <rect x="48" y="343" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="60" y="348">Prompt-injection research</text>
+    </g>
+  </g>
+
+  <!-- 02 · Red & Blue Team Automation (green) -->
+  <g id="pole-02">
+    <rect x="319" y="86" width="270" height="288" rx="14" fill="url(#cardGradGreen)" stroke="#22C55E" stroke-opacity="0.36" stroke-width="1.4"/>
+    <rect x="319" y="86" width="270" height="288" rx="14" fill="none" stroke="#22C55E" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.1;0.62;0.1" dur="4.8s" begin="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="320" y="102" width="3" height="256" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <rect x="339" y="102" width="40" height="28" rx="7" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.55"/>
+    <text x="359" y="121.5" text-anchor="middle" class="badgeGreen">02</text>
+    <g transform="translate(555 116)" fill="none" stroke="#4ADE80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -10 L9 -6 V1 C9 6 4 9 0 11 C-4 9 -9 6 -9 1 V-6 Z"/>
+      <path d="M0 -4 V5 M-4.5 0.5 H4.5"/>
+    </g>
+    <text x="339" y="166" class="title"><tspan x="339" dy="0">Red &amp; Blue Team</tspan><tspan x="339" dy="25">Automation</tspan></text>
+    <line x1="339" y1="205" x2="569" y2="205" stroke="#22C55E" stroke-opacity="0.22"/>
+    <text x="339" y="226" class="tagGreen">// OFFENSE + DEFENSE</text>
+    <g class="sub">
+      <rect x="340" y="253" width="5" height="5" rx="1" fill="#22C55E"/><text x="352" y="258">Agentic offensive killchains</text>
+      <rect x="340" y="283" width="5" height="5" rx="1" fill="#22C55E"/><text x="352" y="288">Automated exploit validation</text>
+      <rect x="340" y="313" width="5" height="5" rx="1" fill="#22C55E"/><text x="352" y="318">Detection &amp; response flows</text>
+      <rect x="340" y="343" width="5" height="5" rx="1" fill="#22C55E"/><text x="352" y="348">Reproducible ZFP evidence</text>
+    </g>
+  </g>
+
+  <!-- 03 · Bespoke Tool Engineering (crimson) -->
+  <g id="pole-03">
+    <rect x="611" y="86" width="270" height="288" rx="14" fill="url(#cardGradRed)" stroke="#FF1F3D" stroke-opacity="0.36" stroke-width="1.4"/>
+    <rect x="611" y="86" width="270" height="288" rx="14" fill="none" stroke="#FF1F3D" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.1;0.62;0.1" dur="4.8s" begin="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="612" y="102" width="3" height="256" rx="1.5" fill="#FF1F3D" fill-opacity="0.88"/>
+    <rect x="631" y="102" width="40" height="28" rx="7" fill="#FF1F3D" fill-opacity="0.12" stroke="#FF1F3D" stroke-opacity="0.55"/>
+    <text x="651" y="121.5" text-anchor="middle" class="badgeRed">03</text>
+    <g transform="translate(847 116)" fill="none" stroke="#FF6B81" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-8 -7 L-2 0 L-8 7"/>
+      <path d="M2 7 H10"/>
+    </g>
+    <text x="631" y="166" class="title"><tspan x="631" dy="0">Bespoke Tool</tspan><tspan x="631" dy="25">Engineering</tspan></text>
+    <line x1="631" y1="205" x2="861" y2="205" stroke="#FF1F3D" stroke-opacity="0.22"/>
+    <text x="631" y="226" class="tagRed">// PURPOSE-BUILT TOOLING</text>
+    <g class="sub">
+      <rect x="632" y="253" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="644" y="258">Purpose-built cyber tools</text>
+      <rect x="632" y="283" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="644" y="288">Protocol, Wi-Fi &amp; lab tooling</text>
+      <rect x="632" y="313" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="644" y="318">CLI / API / harness interfaces</text>
+      <rect x="632" y="343" width="5" height="5" rx="1" fill="#FF1F3D"/><text x="644" y="348">No generic one-size-fits-all</text>
+    </g>
+  </g>
+
+  <!-- 04 · Full-AI Infrastructure (green) -->
+  <g id="pole-04">
+    <rect x="903" y="86" width="270" height="288" rx="14" fill="url(#cardGradGreen)" stroke="#22C55E" stroke-opacity="0.36" stroke-width="1.4"/>
+    <rect x="903" y="86" width="270" height="288" rx="14" fill="none" stroke="#22C55E" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.1;0.62;0.1" dur="4.8s" begin="3.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="904" y="102" width="3" height="256" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <rect x="923" y="102" width="40" height="28" rx="7" fill="#22C55E" fill-opacity="0.12" stroke="#22C55E" stroke-opacity="0.55"/>
+    <text x="943" y="121.5" text-anchor="middle" class="badgeGreen">04</text>
+    <g transform="translate(1139 116)" fill="none" stroke="#4ADE80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-10 -3 L0 -9 L10 -3 L0 3 Z"/>
+      <path d="M-10 2 L0 8 L10 2"/>
+    </g>
+    <text x="923" y="166" class="title"><tspan x="923" dy="0">Full-AI</tspan><tspan x="923" dy="25">Infrastructure</tspan></text>
+    <line x1="923" y1="205" x2="1153" y2="205" stroke="#22C55E" stroke-opacity="0.22"/>
+    <text x="923" y="226" class="tagGreen">// SELF-HOSTED · 24/7 OPS</text>
+    <g class="sub">
+      <rect x="924" y="253" width="5" height="5" rx="1" fill="#22C55E"/><text x="936" y="258">Self-hosted local LLM stacks</text>
+      <rect x="924" y="283" width="5" height="5" rx="1" fill="#22C55E"/><text x="936" y="288">Inference, RAG &amp; memory</text>
+      <rect x="924" y="313" width="5" height="5" rx="1" fill="#22C55E"/><text x="936" y="318">Gateway &amp; proxy rotation</text>
+      <rect x="924" y="343" width="5" height="5" rx="1" fill="#22C55E"/><text x="936" y="348">Systemd multi-host runtime</text>
+    </g>
+  </g>
+
+  <!-- Socle commun : ONE INTEGRATED ECOSYSTEM -->
+  <g id="foundation">
+    <rect x="30" y="426" width="1140" height="52" rx="12" fill="url(#foundationGrad)" stroke="url(#dualStroke)" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="30" y="438" width="3" height="28" rx="1.5" fill="#FF1F3D"/>
+    <rect x="1167" y="438" width="3" height="28" rx="1.5" fill="#22C55E"/>
+    <g stroke="#3B4154" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M56 452 H116 L128 444 H168"/><circle cx="172" cy="444" r="2.5" fill="#FF1F3D" stroke="none"/>
+      <path d="M56 458 H104"/><circle cx="104" cy="458" r="2" fill="#FF6B81" stroke="none"/>
+      <path d="M1144 452 H1084 L1072 444 H1032"/><circle cx="1028" cy="444" r="2.5" fill="#22C55E" stroke="none"/>
+      <path d="M1144 458 H1096"/><circle cx="1096" cy="458" r="2" fill="#4ADE80" stroke="none"/>
+    </g>
+    <text x="600" y="450" text-anchor="middle" class="sans" font-size="15" font-weight="700" letter-spacing="2" fill="#F5F7FA">ONE INTEGRATED ECOSYSTEM</text>
+    <text x="600" y="469" text-anchor="middle" class="sans" font-size="14.5" fill="#B9C0CC">Engineered in code, proven in evidence</text>
+  </g>
+
+  <!-- Légende -->
+  <g class="legend">
+    <circle cx="266" cy="500" r="9" fill="url(#glowGreen)"/>
+    <circle cx="266" cy="500" r="4.5" fill="#22C55E"/>
+    <text x="291" y="505">Red/Blue circuits</text>
+
+    <circle cx="487.1" cy="500" r="5.5" fill="#FF1F3D"/>
+    <circle cx="494.1" cy="500" r="5.5" fill="#22C55E"/>
+    <text x="512.6" y="505">AI &amp; Infra engineering</text>
+
+    <rect x="746.6" y="495" width="10" height="10" transform="rotate(45 751.6 500)" fill="none" stroke="#F5F7FA" stroke-width="1.5"/>
+    <circle cx="751.6" cy="500" r="1.8" fill="#FF6B81"/>
+    <text x="773.6" y="505">Human-verified proofs</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="518" rx="14" fill="none" stroke="url(#dualStroke)" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>
