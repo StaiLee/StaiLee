@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "heracles": {
     "disk_used_pct": "40%",
-    "load": "0.09, 0.09, 0.08",
+    "load": "0.17, 0.11, 0.09",
     "reachable": true
   },
   "kali": {
