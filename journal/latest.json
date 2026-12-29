@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "heracles": {
-    "disk_used_pct": "42%",
-    "load": "0.32, 0.31, 0.34",
+    "disk_used_pct": "40%",
+    "load": "8.78, 6.17, 5.74",
     "reachable": true
   },
   "kali": {
-    "disk_avail_gib": 52.85
+    "disk_avail_gib": 52.79
   },
   "pi": {
-    "disk_used_pct": "13%",
+    "disk_used_pct": "10%",
     "failed_units": 0,
     "reachable": true,
     "systemd": "running"
