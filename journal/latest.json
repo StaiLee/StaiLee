@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "heracles": {
     "disk_used_pct": "41%",
-    "load": "1.73, 3.02, 3.63",
+    "load": "3.05, 4.00, 4.23",
     "reachable": true
   },
   "kali": {
-    "disk_avail_gib": 50.59
+    "disk_avail_gib": 50.48
   },
   "pi": {
     "disk_used_pct": "11%",
